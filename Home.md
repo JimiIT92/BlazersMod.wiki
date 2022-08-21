@@ -1,4 +1,4 @@
-Benvenuti nella wiki ufficiale della *Blazers Mod*!
+Benvenuti nella wiki ufficiale della **Blazers Mod!**
 
 Qui troverete tutte le informazioni relative alla mod, quali crafting, strutture, mob, ecc...
 
